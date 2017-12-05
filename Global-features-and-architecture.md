@@ -37,3 +37,9 @@ The database should save:
 
 TODO by RAE
 
+# List of devices
+
+* [SCINAP](https://github.com/Sinapse-Energia/IoT-Device-Simulator/wiki/Device:-SCINAP)
+* EC-M2M
+* CMC
+
