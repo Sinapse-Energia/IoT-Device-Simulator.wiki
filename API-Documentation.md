@@ -18,7 +18,6 @@ The device is subscribed to `CLIENTID/IOT/ACT/000001` and receives the message
 The device answers through the topic CLIENTID/IOT/MEASUREMENTS with the message 
 721;{ID};{SPI};{PAYLOAD_SPI_R};{FORMAT};{LAT};{LONG};{TIMESTAMP}; === `721;000001;1;TEST_RESPONSE;ASCII;0.112;3.122;11112222333444;`
 
-* ${}: Represents an instance of a variable
 
 
 
